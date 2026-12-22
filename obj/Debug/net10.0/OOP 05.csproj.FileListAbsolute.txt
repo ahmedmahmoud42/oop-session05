@@ -1,0 +1,16 @@
+C:\Users\Click\source\repos\Assignments\OOP 05\obj\Debug\net10.0\OOP 05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Click\source\repos\Assignments\OOP 05\obj\Debug\net10.0\OOP 05.AssemblyInfoInputs.cache
+C:\Users\Click\source\repos\Assignments\OOP 05\obj\Debug\net10.0\OOP 05.AssemblyInfo.cs
+C:\Users\Click\source\repos\Assignments\OOP 05\obj\Debug\net10.0\OOP 05.csproj.CoreCompileInputs.cache
+C:\Users\Click\source\repos\Assignments\OOP 05\bin\Debug\net10.0\OOP 05.exe
+C:\Users\Click\source\repos\Assignments\OOP 05\bin\Debug\net10.0\OOP 05.deps.json
+C:\Users\Click\source\repos\Assignments\OOP 05\bin\Debug\net10.0\OOP 05.runtimeconfig.json
+C:\Users\Click\source\repos\Assignments\OOP 05\bin\Debug\net10.0\OOP 05.runtimeconfig.dev.json
+C:\Users\Click\source\repos\Assignments\OOP 05\bin\Debug\net10.0\OOP 05.dll
+C:\Users\Click\source\repos\Assignments\OOP 05\bin\Debug\net10.0\OOP 05.pdb
+C:\Users\Click\source\repos\Assignments\OOP 05\obj\Debug\net10.0\OOP 05.dll
+C:\Users\Click\source\repos\Assignments\OOP 05\obj\Debug\net10.0\refint\OOP 05.dll
+C:\Users\Click\source\repos\Assignments\OOP 05\obj\Debug\net10.0\OOP 05.pdb
+C:\Users\Click\source\repos\Assignments\OOP 05\obj\Debug\net10.0\OOP 05.genruntimeconfig.cache
+C:\Users\Click\source\repos\Assignments\OOP 05\obj\Debug\net10.0\ref\OOP 05.dll
+C:\Users\Click\source\repos\Assignments\OOP 05\obj\Debug\net10.0\OOP 05.csproj.Up2Date
